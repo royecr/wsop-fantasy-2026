@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-03T09:59:06.968521+00:00",
-    "duration_seconds": 16.3,
+    "fetched_at": "2026-12-04T07:06:27.635078+00:00",
+    "duration_seconds": 18.7,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,18 +12,52 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 12,
+        "events": 13,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 16
+      "total_players_with_chips": 18
     }
   },
   "events": [],
   "players": {
+    "ברנרד ביינדר": {
+      "name_he": "ברנרד ביינדר",
+      "name_en": "Bernard Beinder",
+      "category": "היי רולרים",
+      "price": 5,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-04T07:06:27.634842+00:00",
+      "live_chips": [
+        {
+          "event_no": 2,
+          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "אריק וואסרסון": {
+      "name_he": "אריק וואסרסון",
+      "name_en": "Eric Wasserson",
+      "category": "מיקסד גיימס",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-04T07:06:27.634866+00:00",
+      "live_chips": [
+        {
+          "event_no": 2,
+          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
     "ג'ק סינקלייר": {
       "name_he": "ג'ק סינקלייר",
       "name_en": "Jack Sinclair",
@@ -31,7 +65,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968265+00:00",
+      "last_update": "2026-12-04T07:06:27.634874+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -48,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968290+00:00",
+      "last_update": "2026-12-04T07:06:27.634880+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -65,7 +99,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968297+00:00",
+      "last_update": "2026-12-04T07:06:27.634885+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -82,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968301+00:00",
+      "last_update": "2026-12-04T07:06:27.634888+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -99,7 +133,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968308+00:00",
+      "last_update": "2026-12-04T07:06:27.634893+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -116,7 +150,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968311+00:00",
+      "last_update": "2026-12-04T07:06:27.634897+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -139,7 +173,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968315+00:00",
+      "last_update": "2026-12-04T07:06:27.634900+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -162,7 +196,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968321+00:00",
+      "last_update": "2026-12-04T07:06:27.634904+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -185,7 +219,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968324+00:00",
+      "last_update": "2026-12-04T07:06:27.634907+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -208,7 +242,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968331+00:00",
+      "last_update": "2026-12-04T07:06:27.634912+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -225,7 +259,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968335+00:00",
+      "last_update": "2026-12-04T07:06:27.634914+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -248,7 +282,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968350+00:00",
+      "last_update": "2026-12-04T07:06:27.634924+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -271,7 +305,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968367+00:00",
+      "last_update": "2026-12-04T07:06:27.634929+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -294,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968374+00:00",
+      "last_update": "2026-12-04T07:06:27.634933+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -311,7 +345,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968382+00:00",
+      "last_update": "2026-12-04T07:06:27.634938+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -328,7 +362,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-03T09:59:06.968387+00:00",
+      "last_update": "2026-12-04T07:06:27.634943+00:00",
       "live_chips": [
         {
           "event_no": 46600,
