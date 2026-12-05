@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-05T16:11:56.943971+00:00",
-    "duration_seconds": 23.0,
+    "fetched_at": "2026-12-05T22:57:45.268701+00:00",
+    "duration_seconds": 23.8,
     "sources": [
       {
         "name": "WSOP.com",
@@ -19,28 +19,11 @@
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 21
+      "total_players_with_chips": 18
     }
   },
   "events": [],
   "players": {
-    "בלאז זריאב": {
-      "name_he": "בלאז זריאב",
-      "name_en": "Blaz Zerjav",
-      "category": "מיקסד גיימס",
-      "price": 5,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-05T16:11:56.943657+00:00",
-      "live_chips": [
-        {
-          "event_no": 1,
-          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 12175000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
     "דייוויד קולמן": {
       "name_he": "דייוויד קולמן",
       "name_en": "David Coleman",
@@ -48,115 +31,28 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943686+00:00",
+      "last_update": "2026-12-05T22:57:45.268470+00:00",
       "live_chips": [
         {
           "event_no": 1,
           "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 11725000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "מייק ווטסון": {
-      "name_he": "מייק ווטסון",
-      "name_en": "Mike Watson",
-      "category": "היי רולרים",
-      "price": 15,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-05T16:11:56.943695+00:00",
-      "live_chips": [
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
           "chips": 0,
           "source": "pokernews.com"
         }
       ]
     },
-    "דניאל דבורס": {
-      "name_he": "דניאל דבורס",
-      "name_en": "Daniel Dvoress",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-05T16:11:56.943702+00:00",
-      "live_chips": [
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "קריסטן פוקסן": {
-      "name_he": "קריסטן פוקסן",
-      "name_en": "Kristen Foxen",
-      "category": "היי רולרים",
-      "price": 15,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-05T16:11:56.943707+00:00",
-      "live_chips": [
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "פיל הלמות'": {
-      "name_he": "פיל הלמות'",
-      "name_en": "Phil Hellmuth",
+    "בלאז זריאב": {
+      "name_he": "בלאז זריאב",
+      "name_en": "Blaz Zerjav",
       "category": "מיקסד גיימס",
-      "price": 25,
+      "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943710+00:00",
+      "last_update": "2026-12-05T22:57:45.268491+00:00",
       "live_chips": [
         {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 2,
-          "event_title": "Event #2: $26,000 High Roller PLO/NLH Mixed",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 99,
-          "event_title": "Event #99: $5,000 8-Handed No-Limit Hold'em",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 99,
-          "event_title": "Event #99: $5,000 8-Handed No-Limit Hold'em",
+          "event_no": 1,
+          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -169,7 +65,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943717+00:00",
+      "last_update": "2026-12-05T22:57:45.268501+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -186,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943726+00:00",
+      "last_update": "2026-12-05T22:57:45.268507+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -203,7 +99,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943732+00:00",
+      "last_update": "2026-12-05T22:57:45.268513+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -220,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943735+00:00",
+      "last_update": "2026-12-05T22:57:45.268516+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -237,7 +133,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943742+00:00",
+      "last_update": "2026-12-05T22:57:45.268522+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -254,7 +150,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943746+00:00",
+      "last_update": "2026-12-05T22:57:45.268526+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -277,7 +173,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943749+00:00",
+      "last_update": "2026-12-05T22:57:45.268530+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -300,7 +196,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943755+00:00",
+      "last_update": "2026-12-05T22:57:45.268534+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -323,7 +219,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943770+00:00",
+      "last_update": "2026-12-05T22:57:45.268537+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -346,11 +242,34 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943777+00:00",
+      "last_update": "2026-12-05T22:57:45.268544+00:00",
       "live_chips": [
         {
           "event_no": 98,
           "event_title": "Event #98: $800 Deepstack No-Limit Hold’em",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "פיל הלמות'": {
+      "name_he": "פיל הלמות'",
+      "name_en": "Phil Hellmuth",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-05T22:57:45.268546+00:00",
+      "live_chips": [
+        {
+          "event_no": 99,
+          "event_title": "Event #99: $5,000 8-Handed No-Limit Hold'em",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 99,
+          "event_title": "Event #99: $5,000 8-Handed No-Limit Hold'em",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -363,7 +282,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943791+00:00",
+      "last_update": "2026-12-05T22:57:45.268556+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -386,7 +305,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943796+00:00",
+      "last_update": "2026-12-05T22:57:45.268561+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -409,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943801+00:00",
+      "last_update": "2026-12-05T22:57:45.268566+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -426,7 +345,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943807+00:00",
+      "last_update": "2026-12-05T22:57:45.268572+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -443,7 +362,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-05T16:11:56.943813+00:00",
+      "last_update": "2026-12-05T22:57:45.268578+00:00",
       "live_chips": [
         {
           "event_no": 46600,
