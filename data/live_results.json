@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-06T13:01:26.880523+00:00",
-    "duration_seconds": 20.6,
+    "fetched_at": "2026-12-06T21:40:15.027528+00:00",
+    "duration_seconds": 22.8,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,7 +12,7 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 14,
+        "events": 15,
         "errors": 0
       }
     ],
@@ -31,7 +31,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880283+00:00",
+      "last_update": "2026-12-06T21:40:15.027274+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -48,7 +48,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880308+00:00",
+      "last_update": "2026-12-06T21:40:15.027299+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -65,7 +65,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880315+00:00",
+      "last_update": "2026-12-06T21:40:15.027304+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -82,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880318+00:00",
+      "last_update": "2026-12-06T21:40:15.027307+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -99,7 +99,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880324+00:00",
+      "last_update": "2026-12-06T21:40:15.027312+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -116,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880327+00:00",
+      "last_update": "2026-12-06T21:40:15.027315+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -139,7 +139,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880330+00:00",
+      "last_update": "2026-12-06T21:40:15.027318+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -162,7 +162,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880335+00:00",
+      "last_update": "2026-12-06T21:40:15.027322+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -185,7 +185,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880338+00:00",
+      "last_update": "2026-12-06T21:40:15.027325+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -208,7 +208,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880344+00:00",
+      "last_update": "2026-12-06T21:40:15.027329+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -225,7 +225,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880346+00:00",
+      "last_update": "2026-12-06T21:40:15.027332+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -248,7 +248,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880361+00:00",
+      "last_update": "2026-12-06T21:40:15.027345+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -271,7 +271,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880366+00:00",
+      "last_update": "2026-12-06T21:40:15.027349+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -294,7 +294,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880370+00:00",
+      "last_update": "2026-12-06T21:40:15.027352+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -311,7 +311,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880376+00:00",
+      "last_update": "2026-12-06T21:40:15.027356+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -328,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T13:01:26.880381+00:00",
+      "last_update": "2026-12-06T21:40:15.027360+00:00",
       "live_chips": [
         {
           "event_no": 46600,
