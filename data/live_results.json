@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-06T03:49:39.520754+00:00",
-    "duration_seconds": 20.0,
+    "fetched_at": "2026-12-06T13:01:26.880523+00:00",
+    "duration_seconds": 20.6,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,64 +12,18 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 15,
+        "events": 14,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 18
+      "total_players_with_chips": 16
     }
   },
   "events": [],
   "players": {
-    "דייוויד קולמן": {
-      "name_he": "דייוויד קולמן",
-      "name_en": "David Coleman",
-      "category": "היי רולרים",
-      "price": 15,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-06T03:49:39.520476+00:00",
-      "live_chips": [
-        {
-          "event_no": 1,
-          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 1,
-          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "בלאז זריאב": {
-      "name_he": "בלאז זריאב",
-      "name_en": "Blaz Zerjav",
-      "category": "מיקסד גיימס",
-      "price": 5,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-06T03:49:39.520500+00:00",
-      "live_chips": [
-        {
-          "event_no": 1,
-          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 1,
-          "event_title": "Event #1: $2,750 WSOP Circuit Championship Mystery Bounty",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
     "ג'ק סינקלייר": {
       "name_he": "ג'ק סינקלייר",
       "name_en": "Jack Sinclair",
@@ -77,7 +31,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520508+00:00",
+      "last_update": "2026-12-06T13:01:26.880283+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -94,7 +48,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520515+00:00",
+      "last_update": "2026-12-06T13:01:26.880308+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -111,7 +65,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520521+00:00",
+      "last_update": "2026-12-06T13:01:26.880315+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -128,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520524+00:00",
+      "last_update": "2026-12-06T13:01:26.880318+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -145,7 +99,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520531+00:00",
+      "last_update": "2026-12-06T13:01:26.880324+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -162,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520535+00:00",
+      "last_update": "2026-12-06T13:01:26.880327+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -185,7 +139,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520539+00:00",
+      "last_update": "2026-12-06T13:01:26.880330+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -208,7 +162,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520545+00:00",
+      "last_update": "2026-12-06T13:01:26.880335+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -231,7 +185,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520549+00:00",
+      "last_update": "2026-12-06T13:01:26.880338+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -254,7 +208,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520557+00:00",
+      "last_update": "2026-12-06T13:01:26.880344+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -271,7 +225,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520560+00:00",
+      "last_update": "2026-12-06T13:01:26.880346+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -294,7 +248,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520575+00:00",
+      "last_update": "2026-12-06T13:01:26.880361+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -317,7 +271,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520581+00:00",
+      "last_update": "2026-12-06T13:01:26.880366+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -340,7 +294,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520585+00:00",
+      "last_update": "2026-12-06T13:01:26.880370+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -357,7 +311,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520592+00:00",
+      "last_update": "2026-12-06T13:01:26.880376+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -374,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-06T03:49:39.520597+00:00",
+      "last_update": "2026-12-06T13:01:26.880381+00:00",
       "live_chips": [
         {
           "event_no": 46600,
