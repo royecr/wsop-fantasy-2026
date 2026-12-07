@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-07T03:07:29.882816+00:00",
-    "duration_seconds": 20.7,
+    "fetched_at": "2026-12-07T14:53:28.562224+00:00",
+    "duration_seconds": 24.8,
     "sources": [
       {
         "name": "WSOP.com",
@@ -19,7 +19,7 @@
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 18
+      "total_players_with_chips": 24
     }
   },
   "events": [],
@@ -31,7 +31,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882533+00:00",
+      "last_update": "2026-12-07T14:53:28.561918+00:00",
       "live_chips": [
         {
           "event_no": 4,
@@ -48,12 +48,178 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882557+00:00",
+      "last_update": "2026-12-07T14:53:28.561942+00:00",
       "live_chips": [
         {
           "event_no": 4,
           "event_title": "Event #4: $10,000 GGMillion$",
           "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 5,
+          "event_title": "Event #5: $250,000 WSOP Pro-Am",
+          "chips": 3855000,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "אלכס פוקסן": {
+      "name_he": "אלכס פוקסן",
+      "name_en": "Alex Foxen",
+      "category": "היי רולרים",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561950+00:00",
+      "live_chips": [
+        {
+          "event_no": 5,
+          "event_title": "Event #5: $250,000 WSOP Pro-Am",
+          "chips": 8725000,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 7,
+          "event_title": "Event #7: $50,000 High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 75436,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "פיליפ סטרנהיימר": {
+      "name_he": "פיליפ סטרנהיימר",
+      "name_en": "Philip Sternheimer",
+      "category": "מיקסד גיימס",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561959+00:00",
+      "live_chips": [
+        {
+          "event_no": 5,
+          "event_title": "Event #5: $250,000 WSOP Pro-Am",
+          "chips": 7655000,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "כריסטוף ווגלסאנג": {
+      "name_he": "כריסטוף ווגלסאנג",
+      "name_en": "Christoph Vogelsang",
+      "category": "היי רולרים",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561965+00:00",
+      "live_chips": [
+        {
+          "event_no": 5,
+          "event_title": "Event #5: $250,000 WSOP Pro-Am",
+          "chips": 6910000,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "צ'ינו רים": {
+      "name_he": "צ'ינו רים",
+      "name_en": "Chino Rheem",
+      "category": "מיקסד גיימס",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561968+00:00",
+      "live_chips": [
+        {
+          "event_no": 6,
+          "event_title": "Event #6: $5,300 Bahamas Big Bet Mix",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ברייס יוקי": {
+      "name_he": "ברייס יוקי",
+      "name_en": "Bryce Yockey",
+      "category": "מיקסד גיימס",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561972+00:00",
+      "live_chips": [
+        {
+          "event_no": 6,
+          "event_title": "Event #6: $5,300 Bahamas Big Bet Mix",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ארי אנגל": {
+      "name_he": "ארי אנגל",
+      "name_en": "Ari Engel",
+      "category": "מיד סטייקס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561979+00:00",
+      "live_chips": [
+        {
+          "event_no": 6,
+          "event_title": "Event #6: $5,300 Bahamas Big Bet Mix",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ז'ואאו סימאו": {
+      "name_he": "ז'ואאו סימאו",
+      "name_en": "Joao Simao",
+      "category": "מיד סטייקס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561993+00:00",
+      "live_chips": [
+        {
+          "event_no": 6,
+          "event_title": "Event #6: $5,300 Bahamas Big Bet Mix",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "בני גלאזר": {
+      "name_he": "בני גלאזר",
+      "name_en": "Benny Glaser",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-07T14:53:28.561996+00:00",
+      "live_chips": [
+        {
+          "event_no": 7,
+          "event_title": "Event #7: $50,000 High Roller PLO",
+          "chips": 2125000,
           "source": "pokernews.com"
         }
       ]
@@ -65,7 +231,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882566+00:00",
+      "last_update": "2026-12-07T14:53:28.562004+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -82,29 +248,12 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882573+00:00",
+      "last_update": "2026-12-07T14:53:28.562010+00:00",
       "live_chips": [
         {
           "event_no": 73,
           "event_title": "2017",
           "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "אלכס פוקסן": {
-      "name_he": "אלכס פוקסן",
-      "name_en": "Alex Foxen",
-      "category": "היי רולרים",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-07T03:07:29.882579+00:00",
-      "live_chips": [
-        {
-          "event_no": 73,
-          "event_title": "2017",
-          "chips": 75436,
           "source": "pokernews.com"
         }
       ]
@@ -116,7 +265,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882582+00:00",
+      "last_update": "2026-12-07T14:53:28.562013+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -133,7 +282,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882589+00:00",
+      "last_update": "2026-12-07T14:53:28.562019+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -150,7 +299,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882594+00:00",
+      "last_update": "2026-12-07T14:53:28.562022+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -173,7 +322,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882597+00:00",
+      "last_update": "2026-12-07T14:53:28.562025+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -184,29 +333,6 @@
         {
           "event_no": 96,
           "event_title": "Event #96: $3,000 6-Handed Pot-Limit Omaha",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "ארי אנגל": {
-      "name_he": "ארי אנגל",
-      "name_en": "Ari Engel",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-07T03:07:29.882603+00:00",
-      "live_chips": [
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -219,7 +345,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882607+00:00",
+      "last_update": "2026-12-07T14:53:28.562028+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -242,7 +368,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882615+00:00",
+      "last_update": "2026-12-07T14:53:28.562035+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -259,7 +385,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882618+00:00",
+      "last_update": "2026-12-07T14:53:28.562038+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -282,7 +408,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882630+00:00",
+      "last_update": "2026-12-07T14:53:28.562050+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -305,7 +431,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882636+00:00",
+      "last_update": "2026-12-07T14:53:28.562055+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -328,7 +454,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882640+00:00",
+      "last_update": "2026-12-07T14:53:28.562060+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -345,7 +471,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882647+00:00",
+      "last_update": "2026-12-07T14:53:28.562068+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -362,7 +488,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-07T03:07:29.882653+00:00",
+      "last_update": "2026-12-07T14:53:28.562073+00:00",
       "live_chips": [
         {
           "event_no": 46600,
