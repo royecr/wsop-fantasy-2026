@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T02:21:46.940076+00:00",
-  "duration_seconds": 28.0,
+  "fetched_at": "2026-12-09T16:09:09.464507+00:00",
+  "duration_seconds": 19.9,
   "sources": [
     {
       "name": "WSOP.com",
@@ -11,7 +11,7 @@
     {
       "name": "PokerNews",
       "ok": true,
-      "events": 16,
+      "events": 14,
       "errors": 0
     }
   ],
