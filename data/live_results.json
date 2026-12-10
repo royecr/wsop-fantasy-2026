@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-10T06:38:07.283116+00:00",
-    "duration_seconds": 21.9,
+    "fetched_at": "2026-12-10T23:51:50.896468+00:00",
+    "duration_seconds": 23.9,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,14 +12,14 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 16,
+        "events": 17,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 17
+      "total_players_with_chips": 25
     }
   },
   "events": [],
@@ -31,14 +31,8 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282917+00:00",
+      "last_update": "2026-12-10T23:51:50.896153+00:00",
       "live_chips": [
-        {
-          "event_no": 4,
-          "event_title": "Event #4: $10,000 GGMillion$",
-          "chips": 23675000,
-          "source": "pokernews.com"
-        },
         {
           "event_no": 4,
           "event_title": "Event #4: $10,000 GGMillion$",
@@ -47,18 +41,86 @@
         }
       ]
     },
-    "ג'ק סינקלייר": {
-      "name_he": "ג'ק סינקלייר",
-      "name_en": "Jack Sinclair",
-      "category": "מיד סטייקס",
+    "ברייס יוקי": {
+      "name_he": "ברייס יוקי",
+      "name_en": "Bryce Yockey",
+      "category": "מיקסד גיימס",
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282942+00:00",
+      "last_update": "2026-12-10T23:51:50.896173+00:00",
       "live_chips": [
         {
-          "event_no": 73,
-          "event_title": "2017",
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "בן טולרן": {
+      "name_he": "בן טולרן",
+      "name_en": "Ben Tollerene",
+      "category": "היי רולרים",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896182+00:00",
+      "live_chips": [
+        {
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "סאם סוברל": {
+      "name_he": "סאם סוברל",
+      "name_en": "Sam Soverel",
+      "category": "היי רולרים",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896187+00:00",
+      "live_chips": [
+        {
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "מרטין קברל": {
+      "name_he": "מרטין קברל",
+      "name_en": "Martin Kabrhel",
+      "category": "מיד סטייקס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896193+00:00",
+      "live_chips": [
+        {
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ארתור מרטירוסיאן": {
+      "name_he": "ארתור מרטירוסיאן",
+      "name_en": "Artur Martirosian",
+      "category": "היי רולרים",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896197+00:00",
+      "live_chips": [
+        {
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -71,7 +133,87 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282948+00:00",
+      "last_update": "2026-12-10T23:51:50.896204+00:00",
+      "live_chips": [
+        {
+          "event_no": 8,
+          "event_title": "Event #8: $100,000 Super High Roller PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "לאון סטורם": {
+      "name_he": "לאון סטורם",
+      "name_en": "Leon Sturm",
+      "category": "היי רולרים",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896230+00:00",
+      "live_chips": [
+        {
+          "event_no": 9,
+          "event_title": "Event #9: $5,300 Baha-Monster Stack NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 9,
+          "event_title": "Event #9: $5,300 Baha-Monster Stack NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ברנרד ביינדר": {
+      "name_he": "ברנרד ביינדר",
+      "name_en": "Bernard Beinder",
+      "category": "היי רולרים",
+      "price": 5,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896238+00:00",
+      "live_chips": [
+        {
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "אריק וואסרסון": {
+      "name_he": "אריק וואסרסון",
+      "name_en": "Eric Wasserson",
+      "category": "מיקסד גיימס",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896243+00:00",
+      "live_chips": [
+        {
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "ג'ק סינקלייר": {
+      "name_he": "ג'ק סינקלייר",
+      "name_en": "Jack Sinclair",
+      "category": "מיד סטייקס",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-10T23:51:50.896250+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -88,7 +230,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282952+00:00",
+      "last_update": "2026-12-10T23:51:50.896256+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -105,7 +247,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282955+00:00",
+      "last_update": "2026-12-10T23:51:50.896259+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -122,7 +264,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282959+00:00",
+      "last_update": "2026-12-10T23:51:50.896265+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -139,7 +281,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282962+00:00",
+      "last_update": "2026-12-10T23:51:50.896269+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -162,7 +304,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282966+00:00",
+      "last_update": "2026-12-10T23:51:50.896272+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -185,7 +327,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282969+00:00",
+      "last_update": "2026-12-10T23:51:50.896276+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -208,7 +350,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282971+00:00",
+      "last_update": "2026-12-10T23:51:50.896279+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -231,7 +373,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282976+00:00",
+      "last_update": "2026-12-10T23:51:50.896286+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -248,7 +390,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282978+00:00",
+      "last_update": "2026-12-10T23:51:50.896288+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -271,7 +413,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282987+00:00",
+      "last_update": "2026-12-10T23:51:50.896296+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -294,7 +436,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282990+00:00",
+      "last_update": "2026-12-10T23:51:50.896301+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -317,7 +459,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282994+00:00",
+      "last_update": "2026-12-10T23:51:50.896307+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -334,7 +476,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.282999+00:00",
+      "last_update": "2026-12-10T23:51:50.896313+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -351,7 +493,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-10T06:38:07.283003+00:00",
+      "last_update": "2026-12-10T23:51:50.896319+00:00",
       "live_chips": [
         {
           "event_no": 46600,
