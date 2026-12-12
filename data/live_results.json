@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-11T14:19:31.526176+00:00",
-    "duration_seconds": 24.0,
+    "fetched_at": "2026-12-12T07:29:19.435219+00:00",
+    "duration_seconds": 21.6,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,14 +12,14 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 14,
+        "events": 15,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 25
+      "total_players_with_chips": 21
     }
   },
   "events": [],
@@ -31,7 +31,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525899+00:00",
+      "last_update": "2026-12-12T07:29:19.434929+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -48,7 +48,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525939+00:00",
+      "last_update": "2026-12-12T07:29:19.434965+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -65,7 +65,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525944+00:00",
+      "last_update": "2026-12-12T07:29:19.434972+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -82,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525951+00:00",
+      "last_update": "2026-12-12T07:29:19.434978+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -99,7 +99,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525955+00:00",
+      "last_update": "2026-12-12T07:29:19.434982+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -116,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525963+00:00",
+      "last_update": "2026-12-12T07:29:19.434989+00:00",
       "live_chips": [
         {
           "event_no": 8,
@@ -132,97 +132,6 @@
         }
       ]
     },
-    "תומאס בויבין": {
-      "name_he": "תומאס בויבין",
-      "name_en": "Thomas Boivin",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-11T14:19:31.525966+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 3800000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "פונאט פונסרי": {
-      "name_he": "פונאט פונסרי",
-      "name_en": "Punnat Punsri",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-11T14:19:31.525972+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 3100000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "סטיבן צ'ידוויק": {
-      "name_he": "סטיבן צ'ידוויק",
-      "name_en": "Stephen Chidwick",
-      "category": "היי רולרים",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-11T14:19:31.525976+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 2500000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "דניאל נגראנו": {
-      "name_he": "דניאל נגראנו",
-      "name_en": "Daniel Negreanu",
-      "category": "מיקסד גיימס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-11T14:19:31.525978+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 2300000,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 73,
-          "event_title": "2017",
-          "chips": 71776,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "אדריאן מתיאוס": {
-      "name_he": "אדריאן מתיאוס",
-      "name_en": "Adrian Mateos",
-      "category": "היי רולרים",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-11T14:19:31.525982+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 2100000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
     "ג'ק סינקלייר": {
       "name_he": "ג'ק סינקלייר",
       "name_en": "Jack Sinclair",
@@ -230,7 +139,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525990+00:00",
+      "last_update": "2026-12-12T07:29:19.435008+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -247,12 +156,29 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.525995+00:00",
+      "last_update": "2026-12-12T07:29:19.435015+00:00",
       "live_chips": [
         {
           "event_no": 73,
           "event_title": "2017",
           "chips": 75436,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "דניאל נגראנו": {
+      "name_he": "דניאל נגראנו",
+      "name_en": "Daniel Negreanu",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-12T07:29:19.435018+00:00",
+      "live_chips": [
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 71776,
           "source": "pokernews.com"
         }
       ]
@@ -264,7 +190,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526001+00:00",
+      "last_update": "2026-12-12T07:29:19.435023+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -281,7 +207,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526004+00:00",
+      "last_update": "2026-12-12T07:29:19.435027+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -304,7 +230,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526007+00:00",
+      "last_update": "2026-12-12T07:29:19.435030+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -327,7 +253,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526011+00:00",
+      "last_update": "2026-12-12T07:29:19.435035+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -350,7 +276,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526014+00:00",
+      "last_update": "2026-12-12T07:29:19.435038+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -373,7 +299,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526021+00:00",
+      "last_update": "2026-12-12T07:29:19.435044+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -390,7 +316,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526023+00:00",
+      "last_update": "2026-12-12T07:29:19.435047+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -413,7 +339,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526036+00:00",
+      "last_update": "2026-12-12T07:29:19.435061+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -436,7 +362,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526041+00:00",
+      "last_update": "2026-12-12T07:29:19.435067+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -459,7 +385,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526046+00:00",
+      "last_update": "2026-12-12T07:29:19.435071+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -476,7 +402,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526053+00:00",
+      "last_update": "2026-12-12T07:29:19.435078+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -493,7 +419,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-11T14:19:31.526059+00:00",
+      "last_update": "2026-12-12T07:29:19.435083+00:00",
       "live_chips": [
         {
           "event_no": 46600,
