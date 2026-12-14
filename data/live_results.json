@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-14T04:14:20.466077+00:00",
-    "duration_seconds": 20.2,
+    "fetched_at": "2026-12-14T22:06:24.177145+00:00",
+    "duration_seconds": 21.1,
     "sources": [
       {
         "name": "WSOP.com",
@@ -24,159 +24,35 @@
   },
   "events": [],
   "players": {
-    "ארי אנגל": {
-      "name_he": "ארי אנגל",
-      "name_en": "Ari Engel",
-      "category": "מיד סטייקס",
-      "price": 25,
+    "ברנרד ביינדר": {
+      "name_he": "ברנרד ביינדר",
+      "name_en": "Bernard Beinder",
+      "category": "היי רולרים",
+      "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465808+00:00",
+      "last_update": "2026-12-14T22:06:24.176820+00:00",
       "live_chips": [
         {
           "event_no": 12,
           "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 14,
-          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
           "chips": 0,
           "source": "pokernews.com"
         }
       ]
     },
-    "שון דיב": {
-      "name_he": "שון דיב",
-      "name_en": "Shaun Deeb",
+    "אריק וואסרסון": {
+      "name_he": "אריק וואסרסון",
+      "name_en": "Eric Wasserson",
       "category": "מיקסד גיימס",
-      "price": 25,
+      "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465831+00:00",
+      "last_update": "2026-12-14T22:06:24.176844+00:00",
       "live_chips": [
         {
           "event_no": 12,
           "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 14,
-          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "צ'ינו רים": {
-      "name_he": "צ'ינו רים",
-      "name_en": "Chino Rheem",
-      "category": "מיקסד גיימס",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-14T04:14:20.465835+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 14,
-          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "יורי דזיבילבסקי": {
-      "name_he": "יורי דזיבילבסקי",
-      "name_en": "Yuri Dzivielevski",
-      "category": "מיקסד גיימס",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-14T04:14:20.465840+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 14,
-          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -189,7 +65,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465854+00:00",
+      "last_update": "2026-12-14T22:06:24.176852+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -206,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465859+00:00",
+      "last_update": "2026-12-14T22:06:24.176859+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -223,7 +99,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465865+00:00",
+      "last_update": "2026-12-14T22:06:24.176866+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -240,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465869+00:00",
+      "last_update": "2026-12-14T22:06:24.176869+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -257,7 +133,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465874+00:00",
+      "last_update": "2026-12-14T22:06:24.176875+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -274,7 +150,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465877+00:00",
+      "last_update": "2026-12-14T22:06:24.176880+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -297,7 +173,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465895+00:00",
+      "last_update": "2026-12-14T22:06:24.176884+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -313,6 +189,52 @@
         }
       ]
     },
+    "ארי אנגל": {
+      "name_he": "ארי אנגל",
+      "name_en": "Ari Engel",
+      "category": "מיד סטייקס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-14T22:06:24.176889+00:00",
+      "live_chips": [
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "שון דיב": {
+      "name_he": "שון דיב",
+      "name_en": "Shaun Deeb",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-14T22:06:24.176893+00:00",
+      "live_chips": [
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
     "ג'ייסון ווילר": {
       "name_he": "ג'ייסון ווילר",
       "name_en": "Jason Wheeler",
@@ -320,7 +242,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465902+00:00",
+      "last_update": "2026-12-14T22:06:24.176900+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -337,7 +259,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465906+00:00",
+      "last_update": "2026-12-14T22:06:24.176902+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -360,7 +282,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465920+00:00",
+      "last_update": "2026-12-14T22:06:24.176915+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -383,7 +305,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465925+00:00",
+      "last_update": "2026-12-14T22:06:24.176921+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -406,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465928+00:00",
+      "last_update": "2026-12-14T22:06:24.176925+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -423,7 +345,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465934+00:00",
+      "last_update": "2026-12-14T22:06:24.176932+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -440,7 +362,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-14T04:14:20.465939+00:00",
+      "last_update": "2026-12-14T22:06:24.176938+00:00",
       "live_chips": [
         {
           "event_no": 46600,
