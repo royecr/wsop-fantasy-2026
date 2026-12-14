@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-13T12:32:05.315264+00:00",
-    "duration_seconds": 23.6,
+    "fetched_at": "2026-12-14T04:14:20.466077+00:00",
+    "duration_seconds": 20.2,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,242 +12,107 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 16,
+        "events": 14,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 28
+      "total_players_with_chips": 18
     }
   },
   "events": [],
   "players": {
-    "ברייס יוקי": {
-      "name_he": "ברייס יוקי",
-      "name_en": "Bryce Yockey",
-      "category": "מיקסד גיימס",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.314904+00:00",
-      "live_chips": [
-        {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "בן טולרן": {
-      "name_he": "בן טולרן",
-      "name_en": "Ben Tollerene",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.314945+00:00",
-      "live_chips": [
-        {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "סאם סוברל": {
-      "name_he": "סאם סוברל",
-      "name_en": "Sam Soverel",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.314952+00:00",
-      "live_chips": [
-        {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "מרטין קברל": {
-      "name_he": "מרטין קברל",
-      "name_en": "Martin Kabrhel",
+    "ארי אנגל": {
+      "name_he": "ארי אנגל",
+      "name_en": "Ari Engel",
       "category": "מיד סטייקס",
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.314959+00:00",
+      "last_update": "2026-12-14T04:14:20.465808+00:00",
       "live_chips": [
         {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 14,
+          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
           "chips": 0,
           "source": "pokernews.com"
         }
       ]
     },
-    "ארתור מרטירוסיאן": {
-      "name_he": "ארתור מרטירוסיאן",
-      "name_en": "Artur Martirosian",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.314964+00:00",
-      "live_chips": [
-        {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "בן לאמב": {
-      "name_he": "בן לאמב",
-      "name_en": "Ben Lamb",
+    "שון דיב": {
+      "name_he": "שון דיב",
+      "name_en": "Shaun Deeb",
       "category": "מיקסד גיימס",
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.314973+00:00",
+      "last_update": "2026-12-14T04:14:20.465831+00:00",
       "live_chips": [
         {
-          "event_no": 8,
-          "event_title": "Bryce Yockey Earns Biggest Career Win in Event #8: $100,000 Super High Roller PLO",
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 73,
-          "event_title": "2017",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "תומאס בויבין": {
-      "name_he": "תומאס בויבין",
-      "name_en": "Thomas Boivin",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.314976+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "לאון סטורם": {
-      "name_he": "לאון סטורם",
-      "name_en": "Leon Sturm",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315002+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "אדריאן מתיאוס": {
-      "name_he": "אדריאן מתיאוס",
-      "name_en": "Adrian Mateos",
-      "category": "היי רולרים",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315007+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
+          "event_no": 14,
+          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "דניאל נגראנו": {
-      "name_he": "דניאל נגראנו",
-      "name_en": "Daniel Negreanu",
-      "category": "מיקסד גיימס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315010+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 73,
-          "event_title": "2017",
-          "chips": 71776,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "פונאט פונסרי": {
-      "name_he": "פונאט פונסרי",
-      "name_en": "Punnat Punsri",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315016+00:00",
-      "live_chips": [
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 11,
-          "event_title": "Event #11: $100,000 Super High Roller NLH",
+          "event_no": 97,
+          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -260,40 +125,29 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315019+00:00",
+      "last_update": "2026-12-14T04:14:20.465835+00:00",
       "live_chips": [
         {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 2440000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "ארי אנגל": {
-      "name_he": "ארי אנגל",
-      "name_en": "Ari Engel",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315024+00:00",
-      "live_chips": [
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 2250000,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 14,
+          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -306,57 +160,23 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315029+00:00",
+      "last_update": "2026-12-14T04:14:20.465840+00:00",
       "live_chips": [
         {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 1475000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "יובל ברונשטיין": {
-      "name_he": "יובל ברונשטיין",
-      "name_en": "Yuval Bronshtein",
-      "category": "ישראלים",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315033+00:00",
-      "live_chips": [
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 1185000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "שון דיב": {
-      "name_he": "שון דיב",
-      "name_en": "Shaun Deeb",
-      "category": "מיקסד גיימס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-13T12:32:05.315036+00:00",
-      "live_chips": [
-        {
-          "event_no": 13,
-          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
-          "chips": 1050000,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "event_no": 12,
+          "event_title": "Event #12: $26,000 Super Main Event",
           "chips": 0,
           "source": "pokernews.com"
         },
         {
-          "event_no": 97,
-          "event_title": "Event #97: $25,000 High Roller H.O.R.S.E.",
+          "event_no": 13,
+          "event_title": "Event #13: $26,000 9-Game Mixed Championship",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 14,
+          "event_title": "Event #14: $2,750 Double Board Bomb Pot PLO",
           "chips": 0,
           "source": "pokernews.com"
         }
@@ -369,7 +189,24 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315043+00:00",
+      "last_update": "2026-12-14T04:14:20.465854+00:00",
+      "live_chips": [
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "בן לאמב": {
+      "name_he": "בן לאמב",
+      "name_en": "Ben Lamb",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-14T04:14:20.465859+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -386,12 +223,29 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315048+00:00",
+      "last_update": "2026-12-14T04:14:20.465865+00:00",
       "live_chips": [
         {
           "event_no": 73,
           "event_title": "2017",
           "chips": 75436,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "דניאל נגראנו": {
+      "name_he": "דניאל נגראנו",
+      "name_en": "Daniel Negreanu",
+      "category": "מיקסד גיימס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-14T04:14:20.465869+00:00",
+      "live_chips": [
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 71776,
           "source": "pokernews.com"
         }
       ]
@@ -403,7 +257,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315054+00:00",
+      "last_update": "2026-12-14T04:14:20.465874+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -420,7 +274,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315058+00:00",
+      "last_update": "2026-12-14T04:14:20.465877+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -443,7 +297,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315061+00:00",
+      "last_update": "2026-12-14T04:14:20.465895+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -466,7 +320,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315067+00:00",
+      "last_update": "2026-12-14T04:14:20.465902+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -483,7 +337,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315071+00:00",
+      "last_update": "2026-12-14T04:14:20.465906+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -506,7 +360,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315079+00:00",
+      "last_update": "2026-12-14T04:14:20.465920+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -529,7 +383,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315085+00:00",
+      "last_update": "2026-12-14T04:14:20.465925+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -552,7 +406,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315089+00:00",
+      "last_update": "2026-12-14T04:14:20.465928+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -569,7 +423,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315096+00:00",
+      "last_update": "2026-12-14T04:14:20.465934+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -586,7 +440,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-13T12:32:05.315102+00:00",
+      "last_update": "2026-12-14T04:14:20.465939+00:00",
       "live_chips": [
         {
           "event_no": 46600,

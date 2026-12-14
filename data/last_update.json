@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-13T12:32:05.315264+00:00",
-  "duration_seconds": 23.6,
+  "fetched_at": "2026-12-14T04:14:20.466077+00:00",
+  "duration_seconds": 20.2,
   "sources": [
     {
       "name": "WSOP.com",
@@ -11,13 +11,13 @@
     {
       "name": "PokerNews",
       "ok": true,
-      "events": 16,
+      "events": 14,
       "errors": 0
     }
   ],
   "summary": {
     "total_events_seen": 0,
     "total_players_with_points": 0,
-    "total_players_with_chips": 28
+    "total_players_with_chips": 18
   }
 }
