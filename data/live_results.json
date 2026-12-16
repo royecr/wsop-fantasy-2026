@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-15T16:31:52.377371+00:00",
-    "duration_seconds": 20.0,
+    "fetched_at": "2026-12-16T07:55:05.296103+00:00",
+    "duration_seconds": 22.7,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,98 +12,18 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 13,
+        "events": 15,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 19
+      "total_players_with_chips": 16
     }
   },
   "events": [],
   "players": {
-    "מרטין קברל": {
-      "name_he": "מרטין קברל",
-      "name_en": "Martin Kabrhel",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-15T16:31:52.377077+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 19250000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "אולה שמיאן": {
-      "name_he": "אולה שמיאן",
-      "name_en": "Ole Schemion",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-15T16:31:52.377104+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 17975000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "יאן ארנדס": {
-      "name_he": "יאן ארנדס",
-      "name_en": "Jans Arends",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-15T16:31:52.377117+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 15450000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "דימיטרי אורבנוביץ'": {
-      "name_he": "דימיטרי אורבנוביץ'",
-      "name_en": "Dzmitry Urbanovich",
-      "category": "מיקסד גיימס",
-      "price": 5,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-15T16:31:52.377123+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 10,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 100,
-          "event_title": "Event #100: $1,000 Super Turbo No-Limit Hold'em",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 100,
-          "event_title": "Event #100: $1,000 Super Turbo No-Limit Hold'em",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
     "ג'ק סינקלייר": {
       "name_he": "ג'ק סינקלייר",
       "name_en": "Jack Sinclair",
@@ -111,7 +31,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377130+00:00",
+      "last_update": "2026-12-16T07:55:05.295992+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -128,7 +48,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377136+00:00",
+      "last_update": "2026-12-16T07:55:05.296006+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -145,7 +65,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377141+00:00",
+      "last_update": "2026-12-16T07:55:05.296011+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -162,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377144+00:00",
+      "last_update": "2026-12-16T07:55:05.296013+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -179,7 +99,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377149+00:00",
+      "last_update": "2026-12-16T07:55:05.296016+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -196,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377152+00:00",
+      "last_update": "2026-12-16T07:55:05.296018+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -219,7 +139,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377155+00:00",
+      "last_update": "2026-12-16T07:55:05.296020+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -242,7 +162,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377175+00:00",
+      "last_update": "2026-12-16T07:55:05.296024+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -265,7 +185,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377178+00:00",
+      "last_update": "2026-12-16T07:55:05.296026+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -288,7 +208,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377183+00:00",
+      "last_update": "2026-12-16T07:55:05.296030+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -305,7 +225,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377185+00:00",
+      "last_update": "2026-12-16T07:55:05.296031+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -328,7 +248,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377200+00:00",
+      "last_update": "2026-12-16T07:55:05.296037+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -344,6 +264,29 @@
         }
       ]
     },
+    "דימיטרי אורבנוביץ'": {
+      "name_he": "דימיטרי אורבנוביץ'",
+      "name_en": "Dzmitry Urbanovich",
+      "category": "מיקסד גיימס",
+      "price": 5,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-16T07:55:05.296040+00:00",
+      "live_chips": [
+        {
+          "event_no": 100,
+          "event_title": "Event #100: $1,000 Super Turbo No-Limit Hold'em",
+          "chips": 0,
+          "source": "pokernews.com"
+        },
+        {
+          "event_no": 100,
+          "event_title": "Event #100: $1,000 Super Turbo No-Limit Hold'em",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
     "ג'ו מקיהן": {
       "name_he": "ג'ו מקיהן",
       "name_en": "Joe McKeehen",
@@ -351,7 +294,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377204+00:00",
+      "last_update": "2026-12-16T07:55:05.296042+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -368,7 +311,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377212+00:00",
+      "last_update": "2026-12-16T07:55:05.296046+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -385,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-15T16:31:52.377216+00:00",
+      "last_update": "2026-12-16T07:55:05.296049+00:00",
       "live_chips": [
         {
           "event_no": 46600,
