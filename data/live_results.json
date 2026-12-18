@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-18T04:40:14.923688+00:00",
-    "duration_seconds": 21.3,
+    "fetched_at": "2026-12-18T11:00:09.968964+00:00",
+    "duration_seconds": 21.7,
     "sources": [
       {
         "name": "WSOP.com",
@@ -19,7 +19,7 @@
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 21
+      "total_players_with_chips": 26
     }
   },
   "events": [],
@@ -31,7 +31,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923395+00:00",
+      "last_update": "2026-12-18T11:00:09.968511+00:00",
       "live_chips": [
         {
           "event_no": 12,
@@ -54,7 +54,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923423+00:00",
+      "last_update": "2026-12-18T11:00:09.968543+00:00",
       "live_chips": [
         {
           "event_no": 12,
@@ -77,7 +77,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923456+00:00",
+      "last_update": "2026-12-18T11:00:09.968571+00:00",
       "live_chips": [
         {
           "event_no": 12,
@@ -94,7 +94,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923462+00:00",
+      "last_update": "2026-12-18T11:00:09.968577+00:00",
       "live_chips": [
         {
           "event_no": 12,
@@ -111,7 +111,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923466+00:00",
+      "last_update": "2026-12-18T11:00:09.968580+00:00",
       "live_chips": [
         {
           "event_no": 18,
@@ -140,7 +140,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923470+00:00",
+      "last_update": "2026-12-18T11:00:09.968583+00:00",
       "live_chips": [
         {
           "event_no": 18,
@@ -169,7 +169,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923478+00:00",
+      "last_update": "2026-12-18T11:00:09.968589+00:00",
       "live_chips": [
         {
           "event_no": 19,
@@ -185,6 +185,91 @@
         }
       ]
     },
+    "סנתוש סובארנה": {
+      "name_he": "סנתוש סובארנה",
+      "name_en": "Santhosh Suvarna",
+      "category": "היי רולרים",
+      "price": 10,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-18T11:00:09.968596+00:00",
+      "live_chips": [
+        {
+          "event_no": 20,
+          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "תומאס בויבין": {
+      "name_he": "תומאס בויבין",
+      "name_en": "Thomas Boivin",
+      "category": "היי רולרים",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-18T11:00:09.968598+00:00",
+      "live_chips": [
+        {
+          "event_no": 20,
+          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "מייק ווטסון": {
+      "name_he": "מייק ווטסון",
+      "name_en": "Mike Watson",
+      "category": "היי רולרים",
+      "price": 15,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-18T11:00:09.968603+00:00",
+      "live_chips": [
+        {
+          "event_no": 20,
+          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "צ'ינו רים": {
+      "name_he": "צ'ינו רים",
+      "name_en": "Chino Rheem",
+      "category": "מיקסד גיימס",
+      "price": 20,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-18T11:00:09.968605+00:00",
+      "live_chips": [
+        {
+          "event_no": 20,
+          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "אלכס קיטינג": {
+      "name_he": "אלכס קיטינג",
+      "name_en": "Alex Keating",
+      "category": "מיד סטייקס",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-18T11:00:09.968609+00:00",
+      "live_chips": [
+        {
+          "event_no": 20,
+          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
+          "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
     "ג'ק סינקלייר": {
       "name_he": "ג'ק סינקלייר",
       "name_en": "Jack Sinclair",
@@ -192,7 +277,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923486+00:00",
+      "last_update": "2026-12-18T11:00:09.968613+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -209,7 +294,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923489+00:00",
+      "last_update": "2026-12-18T11:00:09.968615+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -226,7 +311,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923494+00:00",
+      "last_update": "2026-12-18T11:00:09.968619+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -243,7 +328,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923497+00:00",
+      "last_update": "2026-12-18T11:00:09.968621+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -266,7 +351,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923500+00:00",
+      "last_update": "2026-12-18T11:00:09.968624+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -289,7 +374,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923504+00:00",
+      "last_update": "2026-12-18T11:00:09.968627+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -312,7 +397,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923507+00:00",
+      "last_update": "2026-12-18T11:00:09.968629+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -335,7 +420,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923512+00:00",
+      "last_update": "2026-12-18T11:00:09.968633+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -352,7 +437,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923515+00:00",
+      "last_update": "2026-12-18T11:00:09.968635+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -375,7 +460,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923522+00:00",
+      "last_update": "2026-12-18T11:00:09.968640+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -398,7 +483,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923526+00:00",
+      "last_update": "2026-12-18T11:00:09.968645+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -421,7 +506,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923530+00:00",
+      "last_update": "2026-12-18T11:00:09.968649+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -438,7 +523,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923536+00:00",
+      "last_update": "2026-12-18T11:00:09.968653+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -455,7 +540,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-18T04:40:14.923541+00:00",
+      "last_update": "2026-12-18T11:00:09.968658+00:00",
       "live_chips": [
         {
           "event_no": 46600,
