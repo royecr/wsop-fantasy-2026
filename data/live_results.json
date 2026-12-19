@@ -1,7 +1,7 @@
 {
   "last_update": {
-    "fetched_at": "2026-12-19T16:45:42.112298+00:00",
-    "duration_seconds": 20.9,
+    "fetched_at": "2026-12-19T20:07:05.454784+00:00",
+    "duration_seconds": 17.1,
     "sources": [
       {
         "name": "WSOP.com",
@@ -12,37 +12,31 @@
       {
         "name": "PokerNews",
         "ok": true,
-        "events": 15,
+        "events": 11,
         "errors": 0
       }
     ],
     "summary": {
       "total_events_seen": 0,
       "total_players_with_points": 0,
-      "total_players_with_chips": 26
+      "total_players_with_chips": 16
     }
   },
   "events": [],
   "players": {
-    "אלכס פוקסן": {
-      "name_he": "אלכס פוקסן",
-      "name_en": "Alex Foxen",
-      "category": "היי רולרים",
-      "price": 25,
+    "ג'ק סינקלייר": {
+      "name_he": "ג'ק סינקלייר",
+      "name_en": "Jack Sinclair",
+      "category": "מיד סטייקס",
+      "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.111931+00:00",
+      "last_update": "2026-12-19T20:07:05.454507+00:00",
       "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
         {
           "event_no": 73,
           "event_title": "2017",
-          "chips": 75436,
+          "chips": 0,
           "source": "pokernews.com"
         }
       ]
@@ -54,235 +48,29 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.111965+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 73,
-          "event_title": "2017",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "לאון סטורם": {
-      "name_he": "לאון סטורם",
-      "name_en": "Leon Sturm",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112003+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "יאן ארנדס": {
-      "name_he": "יאן ארנדס",
-      "name_en": "Jans Arends",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112012+00:00",
-      "live_chips": [
-        {
-          "event_no": 12,
-          "event_title": "Event #12: $26,000 Super Main Event",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "ג'וש אריה": {
-      "name_he": "ג'וש אריה",
-      "name_en": "Josh Arieh",
-      "category": "מיקסד גיימס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112016+00:00",
-      "live_chips": [
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 5700000,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "סאם סוברל": {
-      "name_he": "סאם סוברל",
-      "name_en": "Sam Soverel",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112021+00:00",
-      "live_chips": [
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 18,
-          "event_title": "Event #18: $26,000 High Roller Turbo PLO",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "דניאל רזאי": {
-      "name_he": "דניאל רזאי",
-      "name_en": "Daniel Rezaei",
-      "category": "היי רולרים",
-      "price": 5,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112032+00:00",
-      "live_chips": [
-        {
-          "event_no": 19,
-          "event_title": "Event #19: $5,300 The Closer",
-          "chips": 0,
-          "source": "pokernews.com"
-        },
-        {
-          "event_no": 19,
-          "event_title": "Event #19: $5,300 The Closer",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "סנתוש סובארנה": {
-      "name_he": "סנתוש סובארנה",
-      "name_en": "Santhosh Suvarna",
-      "category": "היי רולרים",
-      "price": 10,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112042+00:00",
-      "live_chips": [
-        {
-          "event_no": 20,
-          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "תומאס בויבין": {
-      "name_he": "תומאס בויבין",
-      "name_en": "Thomas Boivin",
-      "category": "היי רולרים",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112046+00:00",
-      "live_chips": [
-        {
-          "event_no": 20,
-          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "מייק ווטסון": {
-      "name_he": "מייק ווטסון",
-      "name_en": "Mike Watson",
-      "category": "היי רולרים",
-      "price": 15,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112053+00:00",
-      "live_chips": [
-        {
-          "event_no": 20,
-          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "צ'ינו רים": {
-      "name_he": "צ'ינו רים",
-      "name_en": "Chino Rheem",
-      "category": "מיקסד גיימס",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112056+00:00",
-      "live_chips": [
-        {
-          "event_no": 20,
-          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "אלכס קיטינג": {
-      "name_he": "אלכס קיטינג",
-      "name_en": "Alex Keating",
-      "category": "מיד סטייקס",
-      "price": 25,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112061+00:00",
-      "live_chips": [
-        {
-          "event_no": 20,
-          "event_title": "Event #20: $15,000 Last Chance in Paradise NLH",
-          "chips": 0,
-          "source": "pokernews.com"
-        }
-      ]
-    },
-    "ג'ק סינקלייר": {
-      "name_he": "ג'ק סינקלייר",
-      "name_en": "Jack Sinclair",
-      "category": "מיד סטייקס",
-      "price": 20,
-      "points": 0,
-      "events": [],
-      "last_update": "2026-12-19T16:45:42.112068+00:00",
+      "last_update": "2026-12-19T20:07:05.454532+00:00",
       "live_chips": [
         {
           "event_no": 73,
           "event_title": "2017",
           "chips": 0,
+          "source": "pokernews.com"
+        }
+      ]
+    },
+    "אלכס פוקסן": {
+      "name_he": "אלכס פוקסן",
+      "name_en": "Alex Foxen",
+      "category": "היי רולרים",
+      "price": 25,
+      "points": 0,
+      "events": [],
+      "last_update": "2026-12-19T20:07:05.454539+00:00",
+      "live_chips": [
+        {
+          "event_no": 73,
+          "event_title": "2017",
+          "chips": 75436,
           "source": "pokernews.com"
         }
       ]
@@ -294,7 +82,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112071+00:00",
+      "last_update": "2026-12-19T20:07:05.454543+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -311,7 +99,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112077+00:00",
+      "last_update": "2026-12-19T20:07:05.454549+00:00",
       "live_chips": [
         {
           "event_no": 73,
@@ -328,7 +116,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112080+00:00",
+      "last_update": "2026-12-19T20:07:05.454552+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -351,7 +139,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112084+00:00",
+      "last_update": "2026-12-19T20:07:05.454556+00:00",
       "live_chips": [
         {
           "event_no": 96,
@@ -374,7 +162,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112089+00:00",
+      "last_update": "2026-12-19T20:07:05.454562+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -397,7 +185,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112092+00:00",
+      "last_update": "2026-12-19T20:07:05.454565+00:00",
       "live_chips": [
         {
           "event_no": 97,
@@ -420,7 +208,7 @@
       "price": 10,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112099+00:00",
+      "last_update": "2026-12-19T20:07:05.454571+00:00",
       "live_chips": [
         {
           "event_no": 98,
@@ -437,7 +225,7 @@
       "price": 25,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112101+00:00",
+      "last_update": "2026-12-19T20:07:05.454574+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -460,7 +248,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112110+00:00",
+      "last_update": "2026-12-19T20:07:05.454591+00:00",
       "live_chips": [
         {
           "event_no": 99,
@@ -483,7 +271,7 @@
       "price": 5,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112117+00:00",
+      "last_update": "2026-12-19T20:07:05.454596+00:00",
       "live_chips": [
         {
           "event_no": 100,
@@ -506,7 +294,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112122+00:00",
+      "last_update": "2026-12-19T20:07:05.454600+00:00",
       "live_chips": [
         {
           "event_no": 23337,
@@ -523,7 +311,7 @@
       "price": 15,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112129+00:00",
+      "last_update": "2026-12-19T20:07:05.454606+00:00",
       "live_chips": [
         {
           "event_no": 46600,
@@ -540,7 +328,7 @@
       "price": 20,
       "points": 0,
       "events": [],
-      "last_update": "2026-12-19T16:45:42.112135+00:00",
+      "last_update": "2026-12-19T20:07:05.454612+00:00",
       "live_chips": [
         {
           "event_no": 46600,
